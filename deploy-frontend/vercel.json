@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://adsfsd.vercel.app/api/:path*" },
+    { "source": "/health", "destination": "https://adsfsd.vercel.app/health" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

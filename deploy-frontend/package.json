@@ -1,0 +1,7 @@
+{
+  "name": "benefitfinder-india-deploy-frontend",
+  "private": true,
+  "scripts": {
+    "build": "echo Prebuilt static bundle ready in dist/"
+  }
+}
